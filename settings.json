@@ -1,0 +1,51 @@
+{
+  "bottom_dock_layout": "contained",
+  "tabs": {
+    "file_icons": true,
+    "git_status": true
+  },
+  "title_bar": {
+    "show_menus": true,
+    "show_branch_icon": true
+  },
+  "debugger": {
+    "dock": "left",
+    "stepping_granularity": "line",
+    "timeout": 2000,
+    "format_dap_log_messages": true,
+    "log_dap_communications": true
+  },
+  "agent": {
+    "default_profile": "ask",
+    "default_model": {
+      "provider": "zed.dev",
+      "model": "gpt-5"
+    },
+    "model_parameters": []
+  },
+  "icon_theme": "Material Icon Theme",
+  "telemetry": {
+    "diagnostics": true,
+    "metrics": true
+  },
+  "ui_font_size": 16,
+  "ui_font_features": {
+    "calt": true
+  },
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "Everforest Dark Soft"
+  },
+  "languages": {
+    "CSharp": {
+      "language_servers": ["roslyn", "omnisharp"],
+      "enable_language_server": true,
+      "debuggers": ["netcoredbg"]
+    },
+    "JavaScript": {
+      "language_servers": ["typescript"]
+    }
+  }
+}
